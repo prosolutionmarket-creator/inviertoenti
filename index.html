@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invierto en Ti - Conectamos Emprendedores con Inversionistas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h2>🟣 Invierto en Ti</h2>
+                </div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#inicio" class="nav-link">Inicio</a>
+                    <a href="#como-funciona" class="nav-link">¿Cómo funciona?</a>
+                    <a href="#planes" class="nav-link">Planes</a>
+                    <a href="#empresas" class="nav-link">Empresas</a>
+                    <a href="#contacto" class="nav-link">Contacto</a>
+                </div>
+                <div class="nav-buttons">
+                    <button class="btn btn-outline" onclick="openModal('login')">Iniciar Sesión</button>
+                    <button class="btn btn-primary" onclick="openModal('register')">Registrarse</button>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    La plataforma que conecta <span class="highlight">emprendedores</span> con <span class="highlight">inversionistas</span>
+                </h1>
+                <p class="hero-description">
+                    Democratizamos el acceso al capital y transformamos ideas en oportunidades reales, 
+                    facilitando el encuentro entre quienes buscan crecer y quienes quieren invertir con impacto y rentabilidad.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary btn-large" onclick="openModal('register-entrepreneur')">
+                        <i class="fas fa-rocket"></i>
+                        Soy Emprendedor
+                    </button>
+                    <button class="btn btn-outline btn-large" onclick="openModal('register-investor')">
+                        <i class="fas fa-chart-line"></i>
+                        Soy Inversionista
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/images/hero-meeting.jpg" alt="Reunión de emprendedores" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- Cómo Funciona -->
+    <section id="como-funciona" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">¿Cómo funciona?</h2>
+            <div class="how-it-works-grid">
+                <div class="how-it-works-card">
+                    <div class="card-icon entrepreneur">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3>Para Emprendedores</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Registro gratuito</li>
+                        <li><i class="fas fa-check"></i> Crea tu pitch (video o texto)</li>
+                        <li><i class="fas fa-check"></i> Define qué buscas: capital, garantías o equity</li>
+                        <li><i class="fas fa-check"></i> Clasificación automática por riesgo</li>
+                        <li><i class="fas fa-check"></i> Sube documentos de respaldo</li>
+                    </ul>
+                </div>
+                <div class="how-it-works-card">
+                    <div class="card-icon investor">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Para Inversionistas</h3>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Elige tu plan de suscripción</li>
+                        <li><i class="fas fa-check"></i> Explora perfiles según tu plan</li>
+                        <li><i class="fas fa-check"></i> Accede a proyectos de alto potencial</li>
+                        <li><i class="fas fa-check"></i> Contacta directamente con emprendedores</li>
+                        <li><i class="fas fa-check"></i> Recibe reportes y análisis detallados</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clasificación de Riesgo -->
+    <section class="risk-classification">
+        <div class="container">
+            <h2 class="section-title">Clasificación por Niveles de Riesgo</h2>
+            <div class="risk-grid">
+                <div class="risk-card low-risk">
+                    <div class="risk-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Bajo Riesgo</h3>
+                    <p>Empresas formalizadas con respaldo financiero sólido</p>
+                    <div class="risk-bar">
+                        <div class="risk-fill low"></div>
+                    </div>
+                </div>
+                <div class="risk-card medium-risk">
+                    <div class="risk-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Riesgo Medio</h3>
+                    <p>Proyectos en ejecución sin garantías, pero con ventas</p>
+                    <div class="risk-bar">
+                        <div class="risk-fill medium"></div>
+                    </div>
+                </div>
+                <div class="risk-card high-risk">
+                    <div class="risk-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Alto Riesgo / Innovador</h3>
+                    <p>Ideas con alto potencial, sin formalización ni garantías</p>
+                    <div class="risk-bar">
+                        <div class="risk-fill high"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planes -->
+    <section id="planes" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Planes para Inversionistas</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Free</h3>
+                    <div class="price">$0<span>/mes</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 25 vistas mensuales</li>
+                        <li><i class="fas fa-times"></i> Sin perfiles avanzados</li>
+                        <li><i class="fas fa-times"></i> Sin reportes personalizados</li>
+                        <li><i class="fas fa-times"></i> Sin contacto directo</li>
+                    </ul>
+                    <button class="btn btn-outline">Comenzar Gratis</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Bronce</h3>
+                    <div class="price">$29<span>/mes</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 50 vistas mensuales</li>
+                        <li><i class="fas fa-check"></i> Perfiles básicos</li>
+                        <li><i class="fas fa-times"></i> Sin reportes personalizados</li>
+                        <li><i class="fas fa-times"></i> Sin contacto directo</li>
+                    </ul>
+                    <button class="btn btn-outline">Elegir Bronce</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="featured-badge">Más Popular</div>
+                    <h3>Oro</h3>
+                    <div class="price">$99<span>/mes</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> 200 vistas mensuales</li>
+                        <li><i class="fas fa-check"></i> Perfiles avanzados</li>
+                        <li><i class="fas fa-check"></i> Reportes personalizados</li>
+                        <li><i class="fas fa-check"></i> Contacto directo</li>
+                    </ul>
+                    <button class="btn btn-primary">Elegir Oro</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>Diamante</h3>
+                    <div class="price">$299<span>/mes</span></div>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Vistas ilimitadas</li>
+                        <li><i class="fas fa-check"></i> Acceso total</li>
+                        <li><i class="fas fa-check"></i> Reportes + Matching</li>
+                        <li><i class="fas fa-check"></i> Seguimiento personalizado</li>
+                    </ul>
+                    <button class="btn btn-outline">Elegir Diamante</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Empresas Destacadas -->
+    <section id="empresas" class="companies">
+        <div class="container">
+            <h2 class="section-title">Empresas Destacadas</h2>
+            <p class="section-subtitle">Descubre oportunidades de inversión únicas</p>
+            <div class="companies-grid" id="companies-grid">
+                <!-- Las empresas se cargarán dinámicamente con JavaScript -->
+            </div>
+            <div class="companies-actions">
+                <button class="btn btn-primary" onclick="showAllCompanies()">Ver Todas las Empresas</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🟣 Invierto en Ti</h3>
+                    <p>Democratizando el acceso al capital y transformando ideas en oportunidades reales.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Para Emprendedores</h4>
+                    <ul>
+                        <li><a href="#">Crear Perfil</a></li>
+                        <li><a href="#">Guía de Pitch</a></li>
+                        <li><a href="#">Documentos Necesarios</a></li>
+                        <li><a href="#">Casos de Éxito</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Para Inversionistas</h4>
+                    <ul>
+                        <li><a href="#">Planes y Precios</a></li>
+                        <li><a href="#">Explorar Empresas</a></li>
+                        <li><a href="#">Análisis de Riesgo</a></li>
+                        <li><a href="#">Centro de Ayuda</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> info@inviertoenti.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Ciudad de México, México</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Invierto en Ti. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modales -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()">
+        <div class="modal" onclick="event.stopPropagation()">
+            <div class="modal-header">
+                <h3 id="modal-title">Título del Modal</h3>
+                <button class="modal-close" onclick="closeModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Contenido del modal se carga dinámicamente -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
